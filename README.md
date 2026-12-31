@@ -50,7 +50,7 @@ sudo ./kiosk-setup.sh --url 'https://kiosk.example.org' \
 
 The browser blocks any address that isn't allowed. If a page or login doesn't load, you probably need another `--allow-url`.
 
-## Daily use
+## Post-install kioskctl commands
 
 Run these over SSH:
 
