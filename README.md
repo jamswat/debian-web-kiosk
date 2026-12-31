@@ -3,7 +3,6 @@
 `kiosk-setup.sh` turns a Debian 13 machine into a touchscreen kiosk that shows one website full screen, with an on-screen keyboard. It also sets up automatic updates, a firewall, and basic hardening.
 It is based on Chromium, Squeekboard, and sway.
 
-> **Use a dedicated machine.** The script changes the login console, network access, and boot settings. Have physical access and a bootable USB stick ready in case you need to recover.
 
 ## Before you start
 
@@ -12,6 +11,7 @@ You need:
 - **Debian 13 (trixie)** with working network and APT sources. No desktop environment is needed.
 - **A normal user with `sudo` access** to administer the kiosk. (In the Debian installer, leaving the root password blank gives the first user `sudo`.)
 - **A password or SSH key** for that user, so you can sign in over SSH.
+- **A AIO touchscreen PC, or a touchscreen monitor, if you want the on screen keyboard to work.
 
 ## Quick start
 
